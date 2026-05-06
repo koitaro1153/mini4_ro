@@ -2,9 +2,12 @@ include:
   - board: nice_nano_v2
     qualifiers: ""
     shield: mini4_left
+    artifact-name: mini4_ro_left
   - board: nice_nano_v2
     qualifiers: ""
     shield: mini4_right
+    artifact-name: mini4_ro_right
   - board: nice_nano_v2
     qualifiers: ""
     shield: settings_reset
+    artifact-name: mini4_ro_settings_reset
