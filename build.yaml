@@ -1,0 +1,10 @@
+include:
+  - board: nice_nano_v2
+    qualifiers: ""
+    shield: mini4_left
+  - board: nice_nano_v2
+    qualifiers: ""
+    shield: mini4_right
+  - board: nice_nano_v2
+    qualifiers: ""
+    shield: settings_reset

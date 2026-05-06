@@ -1,0 +1,5 @@
+config SHIELD_MINI4_LEFT
+    def_bool $(shields_list_contains,mini4_left)
+
+config SHIELD_MINI4_RIGHT
+    def_bool $(shields_list_contains,mini4_right)
